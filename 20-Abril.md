@@ -1,0 +1,3 @@
+En este día se nos ofrece la opción de teletrabajo,he comenzado a leer un libro sobre JavaScript en el cual se presentan varios ejemplos para ver en la consola por ejemplo y entender los resultados que va devolviendo.
+Después se ha propuesto un ejercicio para hacer control de grupos y usuarios, el aprendizaje de hoy ha sido que hay que plantear muy bien el ejercicio y plantear una serie de escenarios en los que nos podamos encontrar para que la usabilidad o la funcional de la página cumpla con los requisitos que se piden.
+Este ejercicio posteriormente será testado para ver que todo funciona correctamente.
