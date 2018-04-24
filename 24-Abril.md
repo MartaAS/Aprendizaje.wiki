@@ -21,18 +21,7 @@ arguments[2]
 
 ## Ejemplo y explicación de función recursiva:
 Por último, dado este ejemplo en el libro, nos surgen dudas de por que devuelve true o false:
-var fn = function even (n) {
-     if (n === 0) {
-     return true
-  }
- else return !even(n - 1)
-}
-
-fn(5)
-//=> false
-fn(2)
-//=> true
-
+![](https://github.com/MartaAS/Aprendizaje/blob/master/funcion%20recursiva.png)
 Comenzamos indicando que n = 2, entraría en el if pero como n que vale 2 no es igual a 0, entraría en el else que le resta 1, ahora n valdría 1, vuelve a entrar en el if y como tampoco es igual que 0, volvería a entrar en el else y le volvería a restar 1. ahora el valor que tenemos si que es 0, con lo cual al entrar en el if de nuevo y cumplir con la condición de n === 0 , nos devolvería true.
 Lo que nos va a devolver esta función recursiva depende de las veces que entre en el if y en el else.
 
