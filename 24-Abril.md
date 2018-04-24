@@ -19,6 +19,7 @@ arguments[0]
 arguments[1]
 arguments[2]
 
+## Ejemplo y explicación de función recursiva:
 Por último, dado este ejemplo en el libro, nos surgen dudas de por que devuelve true o false:
 var fn = function even (n) {
      if (n === 0) {
