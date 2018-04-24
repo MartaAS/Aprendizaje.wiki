@@ -1,0 +1,3 @@
+# Aprendizaje diario en la formación de Kairos.
+
+Utilizaré este medio para ir contando un poquito mi experiencia en la formación y cosas a destacar de cada día para tener constancia de mis avances, dudas, aprendizajes, etc...
