@@ -13,3 +13,5 @@ En las funciones cuando le pasas un argumento equivale a definirlo dentro de la 
 
 Existe una metáfora con respecto a las funciones y es que se comparan con crear carpetas y archivos, una vez tu creas una carpeta dentro de otra carpeta que a su vez este dentro de otra carpeta, los archivos que generas únicamente los podrás ver cuando estés dentro de esa carpeta, lo mismo pasa con el ámbito que se crean con las funciones.
 Aquí dejo unos pantallazos de código para ver de forma mas clara lo explicado.
+
+![](https://github.com/MartaAS/Aprendizaje/blob/master/clousure%20y%20pura.png)
