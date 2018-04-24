@@ -15,3 +15,5 @@ Existe una metáfora con respecto a las funciones y es que se comparan con crear
 Aquí dejo unos pantallazos de código para ver de forma mas clara lo explicado.
 
 ![](https://github.com/MartaAS/Aprendizaje/blob/master/clousure%20y%20pura.png)
+
+https://github.com/MartaAS/Aprendizaje/blob/master/no%20es%20closure
