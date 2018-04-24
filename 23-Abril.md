@@ -17,3 +17,8 @@ Aquí dejo unos pantallazos de código para ver de forma mas clara lo explicado.
 ![](https://github.com/MartaAS/Aprendizaje/blob/master/clousure%20y%20pura.png)
 
 https://github.com/MartaAS/Aprendizaje/blob/master/no%20es%20closure
+
+Otra de las cosas que hemos hecho es "jugar" para practicar CSS con este juego:
+https://flukeout.github.io/
+Os dejo este otro para aprender Flexbox que a mi me sirvió de mucho:
+https://flexboxfroggy.com/#es
