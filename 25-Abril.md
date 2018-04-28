@@ -1,10 +1,8 @@
-# Volviendo a la recursividad
-Cuesta entender el concepto de función recursiva o en que casos es mejor implementarla, pues bien, hablamos primero de que es la recursividad.
-Con esta definición que he encontrado en internet creo que se entiende a la perfeccion:
+# COMBINADORES
 
-_Como definición general, podemos decir que una función recursiva es aquella que se llama a si misma para resolverse. Dicho de otra manera, una función recursiva se resuelve con una llamada a si misma, cambiando el valor de un parámetro en la llamada a la función. A través de las sucesivas llamadas recursivas a la función se van obteniendo valores que, computados, sirven para obtener el valor de la función llamada originalmente._
-_El proceso de llamadas recursivas siempre tiene que acabar en una llamada a la función que se resuelve de manera directa, sin necesidad de invocar de nuevo la función. Esto será siempre necesario, para que llegue un momento que se corten las llamadas reiterativas a la función y no se entre en un bucle infinito de invocaciones._
+Los combinadores son funciones que devuelven otra función.
+Vamos a poner en contexto, por ejemplo, cuando tenemos dos funciones que van a realizar la misma acción, es decir, vamos a tener código duplicado, pero además estas dos funciones, cada una va a realizar una cosa diferente, lo que podemos hacer es crear una función en la que ejecutar el código duplicado y mantenemos las otras dos funciones para que ejecuten la parte diferente, ¿demasiado lioso? no os preocupéis, con el siguiente ejemplo se entenderá a la perfección:
+![](https://github.com/MartaAS/Aprendizaje/blob/master/26-04%20carlos%20combinator.png)
 
-
-Con esto se puede entender mejor el ejemplo subido anteriormente a este blog.
-
+Tenemos la función **uno ** y **dos** en las cuales la parte común de ambas serian los _console.log_ y la parte diferente es que cada función ejecuta una operación matemática, pues bien, lo que hacemos, sería crear la función **combinator** que es la que se va a encargar de la parte común, después las funciones **uno** y **dos** realizarían cada una su operación, en este caso una suma.
+A la función **combinator** le vamos a pasar como argumento la parte diferente que queremos que se ejecute.
