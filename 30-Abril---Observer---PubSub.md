@@ -9,7 +9,7 @@ Existen varios tipos a tener en cuenta para el uso de los eventos:
 
  **Observer**: tenemos la posibilidad de manejar mas de un evento, por ejemplo:
 
-https://github.com/MartaAS/Aprendizaje/blob/master/observer-wiki30-04.png
+![](https://github.com/MartaAS/Aprendizaje/blob/master/observer-wiki30-04.png)
 ![](https://github.com/MartaAS/Aprendizaje/blob/master/observerwiki30-04.png)
 
  Este código es un ejemplo parecido al de la hucha, pero en este caso queremos que se nos avise cuando el 
