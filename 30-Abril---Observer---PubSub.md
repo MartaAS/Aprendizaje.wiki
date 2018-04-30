@@ -5,6 +5,7 @@ Los eventos los utilizamos para que se nos avise de un suceso en un momento que 
 
 
 Existen varios tipos a tener en cuenta para el uso de los eventos:
+
  **Nivel 0**: solo permite manejar un evento, en el momento que ponemos un segundo evento, se solaparían y el primero que hemos puesto quedaría inutilizado.
 
  **Observer**: tenemos la posibilidad de manejar mas de un evento, por ejemplo:
