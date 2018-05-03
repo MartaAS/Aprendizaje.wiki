@@ -8,7 +8,7 @@ Dejo un ejemplo de test, en el que se comprueba lo que hace el programa cuando e
 Continuamos con el libro del que ya hemos hablado anteriormente, JavaScript Allonge, y dejo algunas anotaciones:
 ## Método slice():
    devuelve una copia de una parte del array dentro de un nuevo array empezando por el inicio hasta el fin (fin no incluido). El array original no se modificará.
-Por ejemplo: 
+Por ejemplo:
 console.log([0, 1, 2, 3, 4].slice(2, 4));
 // → [2, 3]
 console.log([0, 1, 2, 3, 4].slice(2));
