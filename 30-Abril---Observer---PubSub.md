@@ -7,8 +7,7 @@ Los eventos los utilizamos para que se nos avise de un suceso en un momento que 
 Existen varios tipos a tener en cuenta para el uso de los eventos:
 
  **Nivel 0**: solo permite manejar un evento, en el momento que ponemos un segundo evento, se solaparían y el primero que hemos puesto quedaría inutilizado.
-Por ejemplo tenemos window.onload o window.onerror
-
+Por ejemplo tenemos [window.onload](https://developer.mozilla.org/es/docs/Web/API/GlobalEventHandlers/onload) o [window.onerror](https://developer.mozilla.org/es/docs/Web/API/GlobalEventHandlers/onerror)
  **Observer**: tenemos la posibilidad de manejar mas de un evento, por ejemplo:
 
 ![](https://github.com/MartaAS/Aprendizaje/blob/master/observer-wiki30-04.png)
