@@ -8,7 +8,11 @@ Dejo un ejemplo de test, en el que se comprueba lo que hace el programa cuando e
 Continuamos con el libro del que ya hemos hablado anteriormente, JavaScript Allonge, y dejo algunas anotaciones:
 ## Método slice():
    devuelve una copia de una parte del array dentro de un nuevo array empezando por el inicio hasta el fin (fin no incluido). El array original no se modificará.
-Por ejemplo: si ponemos array.slice(1,3), irá desde la posición 1 a la 3.
+Por ejemplo: 
+console.log([0, 1, 2, 3, 4].slice(2, 4));
+// → [2, 3]
+console.log([0, 1, 2, 3, 4].slice(2));
+// → [2, 3, 4]
 ## Método concat():
 Se usa para unir dos o mas arrays. Este método no cambia los arrays existentes, si no que devuelve un nuevo array.
 Por ejemplo: ([1,2,3].concat[2,3]); nos devolvería [1,2,3,2,3].
