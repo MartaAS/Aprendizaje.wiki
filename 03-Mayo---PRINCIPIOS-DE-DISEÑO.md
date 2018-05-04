@@ -35,6 +35,7 @@ Durante la sesión de hoy hemos visto principios de diseño y quiero compartir a
   Esta todo unido, no en partes diferentes.
 
 1.Decimos que es de **alto nivel** cuando es mas cercano a las personas.
+
 2.en cambio, cuando es mas cercano a las maquinas hablamos de **bajo nivel**.
 
 En muchas ocasiones no pensamos en todas estas cosas, si no que programamos, programamos y programamos sin ser conscientes de la importancia de todo esto, todos nos podemos encontrar con un código "sucio" y mal estructurado, tenemos que ser solidarios con los demás y con nosotros mismos ;)
