@@ -23,4 +23,4 @@ En estos casos, siempre hay que refactorizar de lo mas sencillo a lo mas complic
 
 La verdad es que al hacer este ejercicio hemos aplicado muchos de los conocimientos que nos han ido contando en estos días, como por ejemplo una de las anteriores entradas sobre los principios de diseño.
 
-Os dejo el enlace de github para que podais echar un ojo al código.
+Os dejo el [enlace de github](https://github.com/MartaAS/saber-y-ganar) para que podais echar un ojo al código.
