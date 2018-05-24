@@ -16,7 +16,7 @@ Ahora solamente creamos un objeto llamado **fabriquita** y éste se le manda a l
 Esto simplemente es un ejemplo para poder entender un poquito mejor la programación orientada a objetos, evidentemente, como todo en esta vida, las cosas van mejorando (o no) y hoy en día podemos encontrar _frameworks_ o librerías como pueda ser **React** que es una librería para crear interfaces de usuario que se creó en 2013 en el seno de _Facebook_ y goza de buena salud en el ecosistema de _JavaScript_.
 React permite crear interfaces componentizadas, con el podemos escribir vista y comportamiento juntos en lo que llamamos componentes que posteriormente podemos reutilizar, esto hace del código que sea mas rápido y mantenible.
 
-Aqui dejo un [enlace ](https://reactjs.org/docs/hello-world.html) a la documentacion, no obstante, mas adelante hablaremos con detenimiento de React.
+Aqui dejo un [enlace ](https://reactjs.org/docs/hello-world.html) a la documentacion de React, no obstante, mas adelante hablaremos con detenimiento de React.
 
 
 
