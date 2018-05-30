@@ -22,7 +22,7 @@ En la documentación del **API** vemos que al pasarle **?format=html** al final 
 2) Registraremos un **callback** para el evento load que sucede cuando los datos del servidor están listos para usarse.
 
 **request.addEventListener('load', showPicture);**
-​
+
 **function showImage() {**
 
   **var response = request.responseText;**
