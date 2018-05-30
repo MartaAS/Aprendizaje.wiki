@@ -11,6 +11,7 @@ Iremos paso a paso para reconstruir una peticion:
 1) comenzamos creando el objeto XMLHttpRequest.
 
 **var request = new XMLHttpRequest();**
+
 **request.open('GET', 'https://thecatapi.com/api/images/get?format=html');**
 
 Usamos la palabra _new_ para crear un nuevo objeto que únicamente nos servirá para hacer una petición, en caso de querer hacer otra petición, tendremos que crear otro objeto. Este objeto lo metemos en la variable _request_.
