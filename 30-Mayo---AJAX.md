@@ -15,7 +15,7 @@ Iremos paso a paso para reconstruir una peticion:
 
 Usamos la palabra _new_ para crear un nuevo objeto que únicamente nos servirá para hacer una petición, en caso de querer hacer otra petición, tendremos que crear otro objeto. Este objeto lo metemos en la variable _request_.
 Llamaremos al método open del objeto que hemos creado y le pasamos dos parametros GET y la URL donde realizaremos la petición, en este caso es una **API** que devuelve imágenes aleatorias de gatos, ¿a quien no le gustan los gatos? 
-En la documentación del **API** vemos que al pasarle **?format=html** al final de la **URL**, el servidor nos va a devolver **HTML** directamente, un enlace **<a>** con una imagen de un gato en un **<img>**.
+En la documentación del **API** vemos que al pasarle **?format=html** al final de la **URL**, el servidor nos va a devolver **HTML** directamente, un enlace con una imagen de un gato.
 
 2) Registraremos un **callback** para el evento load que sucede cuando los datos del servidor están listos para usarse.
 
