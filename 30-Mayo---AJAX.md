@@ -43,7 +43,7 @@ Ya hemos visto un ejemplo de una petición muy sencilla, pero... no siempre vamo
 
 En este caso es un ejemplo con imágenes de perros porque, los perros tampoco están mal!! Se puede ver en este [enlace](https://codepen.io/MartaAS/pen/BVyWBE?editors=0010)
 
-Lo que varia con respecto al ejemplo de los gatos, evidentemente es la **URL** que ponemos en el open, otra de las cosas que ha cambiado es la función **callback** ya que en el caso de los gatos metíamos directamente las imágenes en el _body_ del **HTML** y en este caso la respuesta que obtenemos es de tipo **JSON**.
+Lo que varía con respecto al ejemplo de los gatos, evidentemente es la **URL** que ponemos en el open, otra de las cosas que ha cambiado es la función **callback** ya que en el caso de los gatos metíamos directamente las imágenes en el _body_ del **HTML** y en este caso la respuesta que obtenemos es de tipo **JSON**.
 La respuesta que obtenemos la parseamos con **JSON.parse()**, esto quiere decir que la convertimos a un objeto para poder acceder a sus propiedades, en este caso accedemos a la propiedad _message_ que es donde encontramos la **URL** de la imagen que vamos a mostrar.
 
 Existe un método que hace justo lo contrario que **JSON.parse** y es el método **JSON.stringify** que lo que hace es convertir un objeto en una cadena.
