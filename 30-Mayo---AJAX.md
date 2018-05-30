@@ -24,8 +24,11 @@ En la documentación del **API** vemos que al pasarle **?format=html** al final 
 **request.addEventListener('load', showPicture);**
 ​
 **function showImage() {**
+
   **var response = request.responseText;**
+
   **document.body.innerHTML = response;**
+
 **}**
 
 Definimos la función _showImage_ usando _addEventListener_ para que se ejecute con el evento load. La función _showPicture_ toma la respuesta del propio objeto de la petición con la propiedad _responseText_. Por tanto la variable response contendrá el **HTML** que nos ha enviado el servidor. Así que simplemente nos falta por meter ese HTML recibido del servidor como contenido del **body** de la página.
