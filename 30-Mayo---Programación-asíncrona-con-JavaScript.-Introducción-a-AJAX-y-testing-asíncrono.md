@@ -1,6 +1,6 @@
 # PROGRAMACIÓN ASÍNCRONA CON JAVASCRIPT, INTRODUCCIÓN A AJAX Y TESTING ASÍNCRONO.
 
-Cuando hacemos peticiones al servidor se suelen utilizar las peticiones a **AJAX** (aunque también tenemos la promesas que veremos mas adelante), estas llamadas producen cierta asincronía en la ejecución del código ya que cuando hacemos la petición el navegador no se queda parado esperando la respuesta, si no que continua trabajando y se abre un nuevo flujo de trabajo.
+ **AJAX** es muy utilizado para hacer peticiones al servidor (aunque también tenemos la promesas que veremos mas adelante), estas llamadas producen cierta asincronía en la ejecución del código ya que cuando hacemos la petición el navegador no se queda parado esperando la respuesta, si no que continua trabajando y se abre un nuevo flujo de trabajo.
 
 Si necesitamos correr código asíncrono necesitamos **callbacks**, que como ya hemos visto anteriormente, son funciones que pasamos como parámetro a otras funciones, pero es importante saber que _aun que haya **callbacks** no quiere decir que haya asincronía._
 En la sesión de hoy, hablando sobre la asincronía, surge una duda sobre que es el código concurrente, pues bien, el código concurrente es cuando dos bloques de código o dos flujos de ejecución están ejecutándose al mismo tiempo. Importante decir que _si tenemos un código concurrente siempre es asíncrono, pero si tenemos un código asíncrono puede o no ser concurrente._
