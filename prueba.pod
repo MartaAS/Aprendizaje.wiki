@@ -1,0 +1,23 @@
+=head1 Phones Catalog Mobiles (MM!)
+
+=head2 app whith React, Redux, Express and Axios.
+
+=head3 Use:
+
+C<Check that you have no installed, in case you do not have it, install from> L<NODE|https://nodejs.org/en/>.
+
+B<Clone my respository> L<here|https://github.com/MartaAS/phone-catalog-app>
+
+C<Install the dependencies:> B<npm install>.
+
+C<To start the application:> B<npm start>.
+
+C<To run the server:> B<npm run server>
+
+C<It is very  important that both the app and the server are running in the terminal.
+In order to launch the backend we open the folder called backend/serverApi and we execute the command. Launching the app is done in the root  of the project.>
+
+
+
+
+
