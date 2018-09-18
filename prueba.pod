@@ -13,7 +13,7 @@ B<Clone my respository> L<here|https://github.com/MartaAS/phone-catalog-app>
 
 B<Install the dependencies:>
 
- C<npm install>.
+C<npm install>
 
 
 B<To start the application:> 
